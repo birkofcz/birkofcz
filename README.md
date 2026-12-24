@@ -12,7 +12,7 @@ Most of my recent work lives in private repositories, because these are personal
 
 ### 🪶 Light… — a family of lightweight macOS apps
 
-A monorepo of small, focused apps sharing one visual identity. Some are written natively in Swift/AppKit or SwiftUI, others in Electron; several Electron apps are moving to a shared Swift + system WebKit shell that cuts bundle size dramatically (LightText: 250 MB → 1.4 MB; LightTable: 284 MB → 3.5 MB).
+The goal was to build lightweight versions of everyday apps — containing **only the features I actually need**, structured so that **AI agents can work with them too**. They live in a monorepo of small, focused apps sharing one visual identity. Some are written natively in Swift/AppKit or SwiftUI, others in Electron; several Electron apps are moving to a shared Swift + system WebKit shell that cuts bundle size dramatically (LightText: 250 MB → 1.4 MB; LightTable: 284 MB → 3.5 MB).
 
 | App | What it does |
 | --- | --- |
@@ -27,7 +27,7 @@ A monorepo of small, focused apps sharing one visual identity. Some are written 
 
 ### 🧩 Self-hosted portals with MCP, built for AI agents
 
-A monorepo of personal and family web portals, mostly Python (FastAPI, Jinja2, HTMX, SQLite) plus SvelteKit, deployed with Docker and Coolify, with a calm, functional UI design inspired by **Braun and Dieter Rams**. Each portal exposes an **MCP server** so a small team of AI assistants can work inside them with scoped roles and permissions:
+The goal was to build a cohesive, comprehensive platform where **humans and AI agents work together** side by side. It is a monorepo of personal and family web portals, mostly Python (FastAPI, Jinja2, HTMX, SQLite) plus SvelteKit, deployed with Docker and Coolify, with a calm, functional UI design inspired by **Braun and Dieter Rams**. Each portal exposes an **MCP server** so a small team of AI assistants can work inside them with scoped roles and permissions:
 
 - a personal portal for directions, projects, tasks and health habits
 - a home document archive with OCR and full-text search that reads invoice payment QR codes and warns when a supplier's bank account changes
