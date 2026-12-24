@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/header-8bit.gif" alt="Štěpán Beneš — Tech Optimist · Prague · Humans + AI" width="100%" />
+</p>
+
 # Hi, I'm Štěpán 👋
 
 **Technology optimist, lifelong learner, editor and builder from Prague.**
